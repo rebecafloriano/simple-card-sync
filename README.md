@@ -1,73 +1,51 @@
-# React + TypeScript + Vite
+# 📇 Simple Card Sync
+![Preview do Projeto](./src/assets/tela-cartao.png)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A professional, dynamic, and responsive digital business card generator built with **React**, **TypeScript**, and **Tailwind CSS**. This project allows users to create, customize, and instantly export their business cards with a real-time preview.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **Real-Time Editing:** See changes instantly as you type your name, role, and contact info.
+* **Photo Management:** Profile picture upload with size validation (max 1MB) and easy removal.
+* **Dynamic Theming:** Seamless color switching to match your brand identity.
+* **Data Persistence:** Built with `localStorage`, ensuring your data stays safe even if you refresh the page.
+* **Multi-Format Export:**
+    * **PNG Download:** High-quality image export (2x pixel ratio) for digital sharing.
+    * **Print Ready:** Specialized CSS (`@media print`) for clean physical printing.
+* **Mobile-First Design:** Fully optimized for Desktop and Mobile (iOS/Android), including specific fixes for mobile browser quirks.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **React 18** (Vite)
+* **TypeScript** (Strong typing for scalable code)
+* **Tailwind CSS** (Modern utility-first styling)
+* **html-to-image** (DOM-to-Image conversion)
+* **Lucide React** (Consistent iconography)
 
-## Expanding the ESLint configuration
+## 📦 Local Installation
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1.  Clone the repository:
+    ```bash
+    git clone [https://github.com/rebecafloriano/simple-card-sync.git](https://github.com/rebecafloriano/simple-card-sync.git)
+    ```
+2.  Install dependencies:
+    ```bash
+    npm install
+    ```
+3.  Run the development server:
+    ```bash
+    npm run dev
+    ```
+4.  Expose to local network (for mobile testing):
+    ```bash
+    npm run dev -- --host
+    ```
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ⚙️ Deployment
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+This project is automatically deployed via **GitHub Actions**. Any push to the `main` branch triggers the build process and updates the live site on GitHub Pages.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+> **Check it out live:** [rebecafloriano.github.io/simple-card-sync/](https://rebecafloriano.github.io/simple-card-sync/)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+Developed by **Rebeca Erdman** 
